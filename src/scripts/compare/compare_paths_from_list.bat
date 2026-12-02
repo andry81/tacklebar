@@ -191,8 +191,8 @@ if %PATHS_PAIR_INDEX% LSS 10 (
 set "PATHS_PAIR_INDEX_DIR=%SCRIPT_TEMP_CURRENT_DIR%\%PATHS_PAIR_INDEX_PREFIX_STR%"
 if not exist "%PATHS_PAIR_INDEX_DIR%" mkdir "%PATHS_PAIR_INDEX_DIR%"
 
-rem The use of the `type` is required here to recognise the UTF-16 WITH BOM (`sort` can recognise ONLY the UTF-8 input)
-rem But in both cases not `sort` nor `type` CAN NOT recognise the UTF-16 WITHOUT BOM!
+rem The use of the `type` is required here to recognize the UTF-16LE WITH BOM (`sort` can recognize ONLY the UTF-8 input)
+rem But in both cases not `sort` nor `type` CAN NOT recognize the UTF-16 WITHOUT BOM!
 set "FILE_OUT=%PATHS_PAIR_INDEX_DIR%\%~n1.%NUM_PATHS%%~x1"
 if exist "%FILE_PATH%" ^
 if not exist "%FILE_PATH%\*" (

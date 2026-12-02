@@ -25,10 +25,6 @@ if not "%FLAG:~0,1%" == "-" set "FLAG="
 if defined FLAG if "%FLAG%" == "-+" set /A FLAG_FLAGS_SCOPE+=1
 if defined FLAG if "%FLAG%" == "--" set /A FLAG_FLAGS_SCOPE-=1
 
-rem CAUTION:
-rem   Below is a specific case for Windows XP x64 SP2, where both PROCESSOR_ARCHITECTURE and PROCESSOR_ARCHITEW6432 are equal to AMD64 for 32-bit cmd.exe process!
-rem
-
 if defined FLAG (
   if "%FLAG%" == "-elevated" (
     set FLAG_ELEVATED=1

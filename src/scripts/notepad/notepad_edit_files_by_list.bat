@@ -226,8 +226,8 @@ exit /b 0
 
 :USE_BASIC_NOTEPAD
 
-rem The use of the `type` is required here to recognise the UTF-16 WITH BOM.
-rem The `type` CAN NOT recognise the UTF-16 WITHOUT BOM!
+rem The use of the `type` is required here to recognize the UTF-16LE WITH BOM.
+rem The `type` CAN NOT recognize the UTF-16LE WITHOUT BOM!
 
 for /F "usebackq tokens=* delims="eol^= %%i in (`@type "%LIST_FILE_PATH:/=\%"`) do call :OPEN_BASIC_EDITOR
 

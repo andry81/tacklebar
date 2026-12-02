@@ -19,9 +19,6 @@ if %__?FLAG_SHIFT% GTR 0 for /L %%i in (1,1,%__?FLAG_SHIFT%) do shift
 set "EXPAND_PARAM0="
 if %WINDOWS_MAJOR_VER% EQU 5 set "EXPAND_PARAM0=OSWINXP"
 
-rem CAUTION:
-rem   Specific case for Windows XP x64 SP2, where both PROCESSOR_ARCHITECTURE and PROCESSOR_ARCHITEW6432 are equal to AMD64 for 32-bit cmd.exe process!
-rem
 set "EXPAND_PARAM1=OS32"
 if %COMSPEC_X64_VER%0 NEQ 0 set "EXPAND_PARAM1="
 
