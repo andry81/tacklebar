@@ -426,14 +426,15 @@ if defined RETURN_VALUE (
     )
   )
 ) else for /F "tokens=* delims="eol^= %%i in ("%FILE_PATH%") do (
+  echo;  *UNRESOLVED*: "%%i"
   rem format: `	*NOTRESOLVED*|?` to produce an error on copy attempt
   (
     echo;#^> %%i
-    echo;^*NOTRESOLVED^*^|?
+    echo;*NOTRESOLVED*^|?
   ) >> "%COPY_TO_LIST_FILE_TMP%"
-  (echo;%%i^|^*NOTRESOLVED^*) >> "%COPY_FROM_TRANSLATED_LIST_FILE_TMP%"
+  (echo;%%i^|*NOTRESOLVED*) >> "%COPY_FROM_TRANSLATED_LIST_FILE_TMP%"
   exit /b 1
-)
+) >&2
 
 exit /b 0
 

@@ -1,3 +1,6 @@
+2026.12.04:
+* changed: src/scripts/scm/shell/shell_copy_by_list.bat: print unresolved shortcuts
+
 2026.12.02:
 * refactor: *.bat, TODO.txt: minor refactor and cleanup
 
