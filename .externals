@@ -70,8 +70,6 @@ repositories:
     url:          https://github.com/andry81/tacklelib
     version:      master
     subpaths:
-      - __init__
-      - _config
       - vbs
 
   _externals/gitcmd:

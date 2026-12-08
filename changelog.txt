@@ -1,3 +1,8 @@
+2026.12.08:
+* changed: __init__.bat: sync with `contools` project initialization
+* changed: __init__.bat: moved extra externals initialization into sub directories to speedup the root directory initialization
+* changed: .externals: removed `tacklelib` initialization
+
 2026.12.04:
 * changed: src/scripts/scm/shell/shell_copy_by_list.bat: print unresolved shortcuts
 
