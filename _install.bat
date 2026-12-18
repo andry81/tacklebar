@@ -298,20 +298,22 @@ echo;  PythonScript.dll^|---                                                    
 echo;  PythonScript.dll^|reactivate_all_files_forward.py                             ^|-
 echo;  PythonScript.dll^|reactivate_all_files_reversed.py                            ^|-
 echo;  PythonScript.dll^|---                                                         ^|-
-echo;  PythonScript.dll^|reopen_all_not_altered_files_activate_forward.py            ^|-
-echo;  PythonScript.dll^|reopen_all_saved_files_activate_forward.py                  ^|-
+echo;  PythonScript.dll^|reopen_all_not_altered_files.py                             ^|-
+echo;  PythonScript.dll^|reopen_all_saved_files.py                                   ^|-
 echo;  PythonScript.dll^|---                                                         ^|-
-echo;  PythonScript.dll^|open_new_tab_from_current_tab_text_as_file_path_list.py     ^|-
-echo;  PythonScript.dll^|open_new_tab_from_all_file_tabs_text_as_file_path_list.py   ^|-
-echo;  PythonScript.dll^|open_new_instance_from_current_tab_text_as_file_path_list.py^|-
+echo;  PythonScript.dll^|copy_file_paths_from_tab_to_new_tab.py                      ^|-
+echo;  PythonScript.dll^|copy_file_paths_from_tabs_to_new_tab.py                     ^|-
+echo;  PythonScript.dll^|copy_bat_prefix_paths_from_tabs_to_new_instance_tabs.py     ^|-
+echo;  PythonScript.dll^|---                                                         ^|-
+echo;  PythonScript.dll^|open_file_paths_from_tab_as_new_instance_tabs.py            ^|-
 echo;  PythonScript.dll^|---                                                         ^|-
 echo;  PythonScript.dll^|toggle_readonly_flag_for_all_tabs.py                        ^|-
 echo;  PythonScript.dll^|set_readonly_flag_from_all_tab_files.py                     ^|-
 echo;  PythonScript.dll^|clear_readonly_flag_from_all_tab_files.py                   ^|-
 echo;  PythonScript.dll^|---                                                         ^|-
-echo;  PythonScript.dll^|close_all_not_altered_files_activate_forward.py             ^|-
-echo;  PythonScript.dll^|close_all_saved_files_activate_forward.py                   ^|-
-echo;  PythonScript.dll^|close_altered_saved_files_activate_forward.py               ^|-
+echo;  PythonScript.dll^|close_all_not_altered_files.py                              ^|-
+echo;  PythonScript.dll^|close_all_edited_saved_files.py                             ^|-
+echo;  PythonScript.dll^|close_all_saved_files.py                                    ^|-
 echo;  PythonScript.dll^|---                                                         ^|-
 echo;  PythonScript.dll^|close_all_npp_windows.py                                    ^|-
 echo;------------------+------------------------------------------------------------+----------
