@@ -13,6 +13,9 @@ ITEM/\tacklebar\scripts\tools\find\copy_bat_prefix_paths_from_tabs_to_new_instan
 ITEM/\tacklebar\scripts\---
 ITEM/\tacklebar\scripts\tools\find\open_file_paths_from_tab_as_new_instance_tabs.py
 ITEM/\tacklebar\scripts\---
+ITEM/\tacklebar\scripts\tools\expand\expand_env_vars_from_tab_to_new_tab.py
+ITEM/\tacklebar\scripts\tools\expand\expand_env_vars_from_tabs_to_new_instance_tabs.py
+ITEM/\tacklebar\scripts\---
 ITEM/\tacklebar\scripts\tools\tabs\toggle_readonly_flag_for_all_tabs.py
 ITEM/\tacklebar\scripts\tools\tabs\set_readonly_flag_from_all_tab_files.py
 ITEM/\tacklebar\scripts\tools\tabs\clear_readonly_flag_from_all_tab_files.py

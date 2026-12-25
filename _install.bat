@@ -307,6 +307,9 @@ echo;  PythonScript.dll^|copy_bat_prefix_paths_from_tabs_to_new_instance_tabs.py
 echo;  PythonScript.dll^|---                                                         ^|-
 echo;  PythonScript.dll^|open_file_paths_from_tab_as_new_instance_tabs.py            ^|-
 echo;  PythonScript.dll^|---                                                         ^|-
+echo;  PythonScript.dll^|expand_env_vars_from_tab_to_new_tab.py                      ^|-
+echo;  PythonScript.dll^|expand_env_vars_from_tabs_to_new_instance_tabs.py           ^|-
+echo;  PythonScript.dll^|---                                                         ^|-
 echo;  PythonScript.dll^|toggle_readonly_flag_for_all_tabs.py                        ^|-
 echo;  PythonScript.dll^|set_readonly_flag_from_all_tab_files.py                     ^|-
 echo;  PythonScript.dll^|clear_readonly_flag_from_all_tab_files.py                   ^|-
