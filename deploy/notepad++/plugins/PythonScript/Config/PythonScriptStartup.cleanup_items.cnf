@@ -23,3 +23,11 @@ ITEM/\tacklebar\scripts\close_all_saved_files_activate_forward.py
 ITEM/\tacklebar\scripts\close_altered_saved_files_activate_forward.py
 ITEM/\tacklebar\scripts\---
 ITEM/\tacklebar\scripts\close_all_npp_windows.py
+
+ITEM/\tacklebar\scripts\tools\close\close_all_not_altered_files.py
+ITEM/\tacklebar\scripts\tools\close\close_all_edited_saved_files.py
+ITEM/\tacklebar\scripts\tools\close\close_all_saved_files.py
+
+ITEM/\tacklebar\scripts\tools\find\copy_file_paths_from_tab_to_new_tab.py
+ITEM/\tacklebar\scripts\tools\find\copy_file_paths_from_tabs_to_new_tab.py
+ITEM/\tacklebar\scripts\tools\find\open_file_paths_from_tab_as_new_instance_tabs.py
